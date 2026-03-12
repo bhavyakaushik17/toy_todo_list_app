@@ -1,0 +1,11 @@
+.todo-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.todo-list-empty {
+  color: #888;
+  font-style: italic;
+  padding: 1rem 0;
+}

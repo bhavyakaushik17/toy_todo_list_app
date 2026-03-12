@@ -1,0 +1,16 @@
+.venv
+__pycache__
+*.pyc
+*.pyo
+.pytest_cache
+.coverage
+*.db
+*.db-wal
+*.db-shm
+.env
+.env.*
+*.log
+.git
+.deepeval
+evals
+service_account*.json

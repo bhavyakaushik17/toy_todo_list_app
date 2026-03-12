@@ -1,0 +1,43 @@
+.add-todo {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.add-todo input {
+  flex: 1;
+  padding: 0.5rem 0.75rem;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.add-todo input:focus {
+  outline: none;
+  border-color: #646cff;
+}
+
+.add-todo button {
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+  background: #646cff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.add-todo button:hover:not(:disabled) {
+  background: #535bf2;
+}
+
+.add-todo button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.add-todo-error {
+  margin: 0.25rem 0 0;
+  color: #c00;
+  font-size: 0.9rem;
+}

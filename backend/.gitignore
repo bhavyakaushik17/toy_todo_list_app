@@ -1,0 +1,52 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+*.egg
+
+# Virtual environments
+.venv
+.venv/
+env/
+venv/
+
+# SQLite databases
+*.db
+todos.db
+conversations.db
+todos_test.db
+
+# RAG vector store (embeddings cache)
+rag_store.json
+
+# Google service account key (never commit)
+*-credentials.json
+service_account*.json
+
+# Env / secrets (never commit)
+.env
+.env.local
+.env.*.local
+
+# Pytest
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Type checkers / linters
+.mypy_cache/
+.ruff_cache/
+
+# DeepEval
+evals/results/
+.deepeval/
+
+# Stray files from SQLite URI (e.g. file:memdb1)
+file:memdb1
+file:*
+
+# Observability / local trace (optional)
+# *.trace.json
